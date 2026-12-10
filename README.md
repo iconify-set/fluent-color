@@ -52,7 +52,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | Author | [Microsoft Corporation](https://github.com/microsoft/fluentui-system-icons) |
 | License | [MIT](https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE) (`MIT`) |
 | Category | UI Multicolor |
-| Upstream version | 1.1.347 |
+| Upstream version | 1.1.348 |
 | Colors | Multicolor (fixed palette) |
 | Tags | Precise Shapes, Has Padding |
 
